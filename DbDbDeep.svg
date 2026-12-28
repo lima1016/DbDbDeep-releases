@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="DbDbDeep 단면">
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="10" y1="12" x2="88" y2="76"><stop offset="0" stop-color="#dfb776"/><stop offset="0.2" stop-color="#fff3d6"/><stop offset="0.34" stop-color="#f5d9a7"/><stop offset="0.54" stop-color="#dfb776"/><stop offset="0.78" stop-color="#b78b52"/><stop offset="1" stop-color="#dfb776"/></linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="95" y2="0"><stop offset="0" stop-color="#dfb776"/><stop offset="0.13" stop-color="#f5d9a7"/><stop offset="0.25" stop-color="#fff3d6"/><stop offset="0.55" stop-color="#f5d9a7"/><stop offset="0.8" stop-color="#fff3d6"/><stop offset="1" stop-color="#dfb776"/></linearGradient>
+    <linearGradient id="cut" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="95" y2="0"><stop offset="0" stop-color="#724725"/><stop offset="0.17" stop-color="#dfb776"/><stop offset="0.35" stop-color="#b78b52"/><stop offset="0.71" stop-color="#724725"/><stop offset="1" stop-color="#b78b52"/></linearGradient>
+  </defs>
+  <path fill="url(#cut)" d="M19 8H55C75 8 87 15 93 30H6Z M6 38H95Q97 50 95 62H6L20 50Z M6 70H93C87 85 75 92 55 92H19Z"/>
+  <path fill="url(#rim)" d="M6 30L19 8H55C75 8 87 15 93 30L90 27.3H9.4Z M6 38H95L93.6 39.5L92 42H15L10.5 39.5Z M6 70H93L85 74H13L20.2 89.3L19 92Z"/>
+  <path fill="url(#face)" d="M20 9.5H55C73.5 9.5 84.5 15.6 90 27.3H9.4Z M10.5 39.5H93.6Q95 49 93.6 59.3H10.5L22 49.4Z M9.4 71.5H90C83.5 83.7 72 89.3 55 89.3H20.2Z"/>
+</svg>

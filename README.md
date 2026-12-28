@@ -1,8 +1,19 @@
-# DbDbDeep
+<h1 align="center">
+  <img src="DbDbDeep.svg" width="64" height="64" alt=""><br>
+  DbDbDeep
+</h1>
 
-PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, OpenSearch, Elasticsearch를 다루는 데스크톱 DB 클라이언트입니다. 이 저장소는 설치 파일과 업데이트만 제공합니다.
+DbDbDeep is a desktop database client for PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, OpenSearch, and Elasticsearch.
 
-## 설치
+![DbDbDeep running a SQL query, filtering orders by city, charting order status, and showing the execution plan](dbdbdeep.gif)
+
+- Organize connections by project and environment.
+- Run queries, inspect execution plans, and compare timings.
+- Filter results, create charts, and export data.
+
+## Download
+
+Run one command to install. Run it again to update.
 
 **Windows x64** (PowerShell)
 
@@ -10,8 +21,6 @@ PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, OpenSearch, Elasticsearch를 다루
 irm https://raw.githubusercontent.com/lima1016/DbDbDeep-releases/main/install.ps1 | iex
 ```
 
-macOS(Apple Silicon)용은 준비하고 있습니다.
+macOS (Apple Silicon) is coming soon.
 
-같은 명령을 다시 실행하면 최신 버전으로 바뀝니다. 명령은 내려받은 파일의 SHA-256을 [게시된 값](https://github.com/lima1016/DbDbDeep-releases/releases/latest/download/SHA256SUMS.txt)과 비교한 뒤 설치합니다.
-
-직접 받으려면 [최신 릴리스](https://github.com/lima1016/DbDbDeep-releases/releases/latest)를 여세요.
+The command checks the download against the published [SHA-256 checksums](https://github.com/lima1016/DbDbDeep-releases/releases/latest/download/SHA256SUMS.txt) before installing. You can also download from the [latest release](https://github.com/lima1016/DbDbDeep-releases/releases/latest).
