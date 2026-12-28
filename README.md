@@ -21,6 +21,10 @@ Run one command to install. Run it again to update.
 irm https://raw.githubusercontent.com/lima1016/DbDbDeep-releases/main/install.ps1 | iex
 ```
 
-macOS (Apple Silicon) is coming soon.
+**macOS, Apple Silicon** (Terminal)
 
-The command checks the download against the published [SHA-256 checksums](https://github.com/lima1016/DbDbDeep-releases/releases/latest/download/SHA256SUMS.txt) before installing. You can also download from the [latest release](https://github.com/lima1016/DbDbDeep-releases/releases/latest).
+```sh
+curl -fsSL https://raw.githubusercontent.com/lima1016/DbDbDeep-releases/main/install.sh | sh
+```
+
+The command checks the download against the published [SHA-256 checksums](https://github.com/lima1016/DbDbDeep-releases/releases/latest/download/SHA256SUMS.txt) before installing. You can also download from the [latest release](https://github.com/lima1016/DbDbDeep-releases/releases/latest). The macOS app is not notarized by Apple, so macOS may block it the first time you open it from the DMG.
