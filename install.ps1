@@ -8,7 +8,7 @@
   $releases = 'https://github.com/lima1016/DbDbDeep-releases/releases'
 
   if (-not [Environment]::Is64BitOperatingSystem) { throw '64비트 Windows에서만 설치할 수 있습니다.' }
-  # 창 없는 설치는 켜진 앱을 바로 끌 수 있다. 작업을 잃지 않게 먼저 멈춘다.
+  # 사용 중인 앱을 교체하지 않도록 내려받기 전에 확인한다.
   if (Get-Process -Name DbDbDeep -ErrorAction SilentlyContinue) { throw 'DbDbDeep이 켜져 있습니다. 앱을 끈 뒤 다시 실행해 주세요.' }
 
   $temp = Join-Path ([IO.Path]::GetTempPath()) ('dbdbdeep-' + [guid]::NewGuid().ToString('N'))
@@ -30,10 +30,11 @@
       throw '내려받은 파일이 게시된 파일과 달라 설치하지 않았습니다. 다시 시도해 주세요.'
     }
 
-    Write-Host '설치하는 중'
-    $done = Start-Process -FilePath $setup -ArgumentList '/S' -Wait -PassThru
-    if ($done.ExitCode -ne 0) { throw "설치를 끝내지 못했습니다. (코드 $($done.ExitCode))" }
-    Write-Host "DbDbDeep $version 설치를 마쳤습니다. 시작 메뉴에서 DbDbDeep을 여세요."
+    Write-Host "DbDbDeep $version 설치 창에서 계속해 주세요."
+    # 인자 없이 실행해야 자체 설치 창이 열린다. '바로 열기'로 실행한 앱은 기다리지 않는다.
+    $installer = Start-Process -FilePath $setup -PassThru
+    $installer.WaitForExit()
+    if ($installer.ExitCode -ne 0) { throw "설치를 끝내지 못했습니다. (코드 $($installer.ExitCode))" }
   } finally {
     Remove-Item -LiteralPath $temp -Recurse -Force -ErrorAction SilentlyContinue
   }
